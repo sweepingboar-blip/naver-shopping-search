@@ -1,0 +1,6 @@
+# 네이버 API 키가 들어있는 폴더를 제외합니다.
+.streamlit/secrets.toml
+
+# 파이썬 실행 시 생성되는 임시 파일들을 제외합니다.
+__pycache__/
+*.pyc
